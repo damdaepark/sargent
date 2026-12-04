@@ -171,6 +171,7 @@ public build yet.
 | **Proxy run** | Solve the same flowsheet with Aspen Plus or DWSIM installed on your computer and bring the results and errors back; import and export Aspen Plus and DWSIM files | Included |
 | **Equation-oriented optimization** | Pyomo model of the converged flowsheet, solved with IPOPT | Included |
 | **Derivative-free optimization** | NSGA-II (multi-objective) or Bayesian optimization; Pareto and parallel-coordinate plots | Included |
+| **Property parameters as decision variables** | Binary interaction parameters (NRTL, Wilson, UNIQUAC, kij, Henry's constants), critical constants and correlation coefficients vary in derivative-free optimizations and case studies: the sensitivity of a design to uncertain thermodynamic data, or a fit of the parameters to plant data | Next release |
 | **Parallel simulation** | Case studies and optimization cases run simultaneously in worker processes of one computer or on a Ray cluster, each with Sargent, Aspen Plus or DWSIM | Included |
 | **Online connection** | TCP/IP connection to a reconfigurable plant (self-driving lab): module map, interlocks, wiring export. Links to PubChem, NIST Chemistry WebBook, Reaxys, SciFinder, Open Reaction Database and ASKCOS | Included (plant control in development) |
 | **Agentic AI** | In-app AI assistant that reads and edits the model, runs simulations and studies (OpenAI, Anthropic or a local OpenAI-compatible server, with your own API key), and an MCP server for external AI agents | Included |
