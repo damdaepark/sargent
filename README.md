@@ -9,17 +9,13 @@
 loop of a chemical process: flowsheet simulation, heat integration, optimization, techno-economic and life cycle
 assessment, AI prediction of properties, and links to commercial simulators and to a physical plant.
 It runs many simulations at once, on the cores of one computer or on a cluster.
+See the [tutorial video](https://github.com/damdaepark/sargent/releases/download/v0.5/sargent_process_development_through_AI_chat.mp4)
+(8 min 52 s, MP4) for the core features in one design session run from the AI chat, from the screening of molecules
+to the link to a physical plant.
 
 > **Version 0.5** is the current public build. It contains the simulator, the optimizers, the simulator links and the
 > AI assistant. Heat exchanger network synthesis, TEA / LCA and the AI prediction models are not included in this
 > build; their buttons are shown but disabled. They will be enabled from version 1.0 on (see [Roadmap](#roadmap)).
-
-## Demo video
-
-**[Process development through AI chat](https://github.com/damdaepark/sargent/releases/download/v0.5/sargent_process_development_through_AI_chat.mp4)**
-(8 min 52 s, MP4, 61 MB): the AI assistant develops a CO2 capture and conversion process in the chat, from the
-amine screening and the reaction network to the flowsheet, optimization, heat integration, TEA / LCA and the plant link.
-Some steps of the video use features of a later release.
 
 ## Feature tour
 
