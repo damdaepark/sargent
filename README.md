@@ -8,7 +8,10 @@
 **Sargent is an integrated process systems engineering platform.** One desktop application covers the whole design
 loop of a chemical process: flowsheet simulation, heat integration, optimization, techno-economic and life cycle
 assessment, AI prediction of properties, and links to commercial simulators and to a physical plant.
-It runs many simulations at once, on the cores of one computer or on a cluster.
+Heat integration is rigorous: the heat exchanger network is synthesized as a stage-wise superstructure MINLP
+(Yee and Grossmann, 1990) on a Pyomo backend, which chooses the matches, loads, stream splits and utility levels
+together for the minimum total annual cost along the actual temperature-heat curves of the streams, phase changes
+included. It runs many simulations at once, on the cores of one computer or on a cluster.
 See the [tutorial video](https://github.com/damdaepark/sargent/releases/download/v0.5/sargent_process_development_through_AI_chat.mp4)
 (8 min 52 s, MP4) for the core features in one design session run from the AI chat, from the screening of molecules
 to the link to a physical plant.
@@ -150,7 +153,7 @@ public build yet.
 
 <img src="https://raw.githubusercontent.com/damdaepark/sargent/main/docs/gif/18_evaluation_tea.gif" width="100%">
 
-**TEA setup** (*later release*): choose the units left out of the TEA and the heat integration
+**TEA setup** (*later release*): mark units as virtual (bookkeeping blocks such as recycle splitters, not real equipment), so the TEA and the heat integration leave them out
 
 <img src="https://raw.githubusercontent.com/damdaepark/sargent/main/docs/gif/35_tea_configure_units.gif" width="100%">
 
@@ -178,7 +181,7 @@ public build yet.
 | **Parallel simulation** | Case studies and optimization cases run simultaneously in worker processes of one computer or on a Ray cluster, each with Sargent, Aspen Plus or DWSIM | Included |
 | **Online connection** | TCP/IP connection to a reconfigurable plant (self-driving lab): module map, interlocks, wiring export. Links to PubChem, NIST Chemistry WebBook, Reaxys, SciFinder, Open Reaction Database and ASKCOS | Included (plant control in development) |
 | **Agentic AI** | In-app AI assistant that reads and edits the model, runs simulations and studies (OpenAI, Anthropic or a local OpenAI-compatible server, with your own API key), and an MCP server for external AI agents | Included |
-| **Heat exchanger network synthesis (HENS)** | Heat exchanger network of the solved flowsheet: matches, heat recovered, total annual cost | Not included |
+| **Heat exchanger network synthesis (HENS)** | Heat exchanger network of the solved flowsheet by simultaneous synthesis: stage-wise superstructure MINLP (Yee and Grossmann, 1990) in Pyomo, solved with Gurobi or SCIP; pinch targeting and a sequential method (transshipment MILP) as well. Matches, heat recovered, total annual cost | Not included |
 | **Techno-economic analysis (TEA)** | CAPEX, OPEX, NPV and minimum selling price of the target product; tornado sensitivity | Not included |
 | **Life cycle assessment (LCA)** | Cradle-to-gate and cradle-to-grave impacts per kg of product; uncertainty from the choice of LCI datasets | Not included |
 | **Property prediction** | Pure-component parameters from the molecular structure: Joback (included) and graph neural networks (not included) | Joback only |
