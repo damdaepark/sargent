@@ -16,7 +16,7 @@ See the [tutorial video](https://github.com/damdaepark/sargent/releases/download
 (8 min 52 s, MP4) for the core features in one design session run from the AI chat, from the screening of molecules
 to the link to a physical plant.
 
-> **Version 0.5** is the current public build. It contains the simulator, the optimizers, the simulator links and the
+> **Version 0.6** is the current public build. It contains the simulator, the optimizers, the simulator links and the
 > AI assistant. Heat exchanger network synthesis, TEA / LCA and the AI prediction models are not included in this
 > build; their buttons are shown but disabled. They will be enabled from version 1.0 on (see [Roadmap](#roadmap)).
 
@@ -171,13 +171,13 @@ public build yet.
 
 ## Integrated features
 
-| Feature | What it does | 0.5 |
+| Feature | What it does | 0.6 |
 |---|---|---|
 | **Flowsheet simulation** | Sequential-modular solver with automatic or user-chosen tear streams (Wegstein, Broyden, direct substitution) and compiled property kernels | Included |
 | **Proxy run** | Solve the same flowsheet with Aspen Plus or DWSIM installed on your computer and bring the results and errors back; import and export Aspen Plus and DWSIM files | Included |
 | **Equation-oriented optimization** | Pyomo model of the converged flowsheet, solved with IPOPT | Included |
 | **Derivative-free optimization** | NSGA-II (multi-objective) or Bayesian optimization; Pareto and parallel-coordinate plots | Included |
-| **Property parameters as decision variables** | Binary interaction parameters (NRTL, Wilson, UNIQUAC, kij, Henry's constants), critical constants and correlation coefficients vary in derivative-free optimizations and case studies: the sensitivity of a design to uncertain thermodynamic data, or a fit of the parameters to plant data | Next release |
+| **Property parameters as decision variables** | Binary interaction parameters (NRTL, Wilson, UNIQUAC, kij, Henry's constants), critical constants and correlation coefficients vary in derivative-free optimizations and case studies: the sensitivity of a design to uncertain thermodynamic data, or a fit of the parameters to plant data | Included |
 | **Parallel simulation** | Case studies and optimization cases run simultaneously in worker processes of one computer or on a Ray cluster, each with Sargent, Aspen Plus or DWSIM | Included |
 | **Online connection** | TCP/IP connection to a reconfigurable plant (self-driving lab): module map, interlocks, wiring export. Links to PubChem, NIST Chemistry WebBook, Reaxys, SciFinder, Open Reaction Database and ASKCOS | Included (plant control in development) |
 | **Agentic AI** | In-app AI assistant that reads and edits the model, runs simulations and studies (OpenAI, Anthropic or a local OpenAI-compatible server, with your own API key), and an MCP server for external AI agents | Included |
@@ -197,7 +197,26 @@ public build yet.
 - Property analysis: pure-component curves, Txy / Pxy, ternary residue-curve maps, azeotrope search, phase
   envelopes
 
-What is new in 0.5:
+What is new in 0.6:
+
+- Property parameters (binary interaction, Henry's constants, critical constants, correlation coefficients) as
+  variables of case studies and derivative-free optimizations.
+- Electrolytes: the solution chemistry is solved on the stages of absorbers and strippers, and in FLASH3.
+- AI agents (in-app chat and MCP server) reach the functions of the ribbon without the mouse: model files, import and
+  export, undo and redo, proxy runs, convergence and tear streams, parameter fits, property analysis, optimization
+  problems, saved studies, plant wiring and experiments. New commands: `sargent-mcp` starts the MCP server
+  (`sargent-mcp --headless model.yaml` without a window), and `sargent-chat` the chat in a terminal. Use them in place
+  of `python -m sargent.mcp_server`, which does not run in the compiled wheel.
+- Reactors: the size can be given as a gas or weight hourly space velocity (GHSV, WHSV).
+- An AI connects to a real plant, or changes its address, only after a person approves it in the window. It sends
+  compound names or structures to outside services only when you allow it once in the settings.
+- AI assistant: a line under the chat shows the running tool, its progress and the time, with a Stop button.
+- Control > Experiments: an experiment plan, and the next conditions proposed from the results (Gaussian process with
+  expected improvement).
+- Control > Live view: a webcam or network camera of the plant in its own window; nothing is recorded.
+- Fixes: results tables of RGIBBS blocks through the AI tools, and the "Design spec format" help for AI agents.
+
+New in 0.5:
 
 - Property packages: one model can hold several named packages (for example NRTL-1 and a second NRTL with other
   parameters), each with its own parameters, vapor phase and transport method. Every block chooses its package, and

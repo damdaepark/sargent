@@ -5,13 +5,15 @@ its own license. Nothing in the Sargent license restricts the rights you have un
 
 ## Trademarks
 
-PubChem, NIST Chemistry WebBook, MolPort, Chemspace, Reaxys, CAS SciFinder, Open Reaction Database (ORD), ASKCOS, Zauba
-and Alibaba are names or trademarks of their respective owners (U.S. National Library of Medicine; National Institute of
-Standards and Technology; Molport SIA; Chemspace; Elsevier B.V.; American Chemical Society; the ORD project;
-Massachusetts Institute of Technology; Zauba Technologies; Alibaba Group). Their
-icons are shown in Sargent only as links to their web sites; Sargent is not affiliated with or endorsed by them.
+PubChem, NIST Chemistry WebBook, MolPort, Chemspace, Mcule, Reaxys, CAS SciFinder, Open Reaction Database (ORD), ASKCOS,
+Zauba and Alibaba are names or trademarks of their respective owners (U.S. National Library of Medicine; National
+Institute of Standards and Technology; Molport SIA; Chemspace; Mcule.com Kft.; Elsevier B.V.; American Chemical Society;
+the ORD project; Massachusetts Institute of Technology; Zauba Technologies; Alibaba Group). Their names are used in
+Sargent only as text, on links to their web sites and on the supplier choices of an order; Sargent shows none of their
+logos (its buttons carry generic icons of its own). Sargent is not affiliated with or endorsed by them.
 Aspen Plus is a trademark of Aspen Technology, Inc.; DWSIM is a project of Daniel Medeiros; openLCA is a product of
-GreenDelta GmbH; Sargent is not affiliated with any of them.
+GreenDelta GmbH. Their names are used only as text, with generic icons of Sargent (no logos or program icons); Sargent
+is not affiliated with any of them.
 
 ## Not included (used only when installed by you)
 

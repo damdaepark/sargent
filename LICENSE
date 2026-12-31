@@ -20,19 +20,25 @@ By installing or using the Software you agree to this Agreement. If you do not a
 3. Commercial use
    Any use of the Software by or for a for-profit entity, for consulting or other paid services, for the design or
    operation of commercial plants, or as part of a commercial product or service requires a separate written
-   commercial license from the Licensor. Contact the Licensor (section 10) before such use.
+   commercial license from the Licensor. Contact the Licensor (section 11) before such use.
 
 4. Restrictions
    You may not, and may not allow others to:
    (a) copy, distribute, publish, sell, rent, lease, sublicense or otherwise make the Software available to any
        third party, except copies of the unmodified packages within your own organization for uses allowed by
        section 2;
-   (b) reverse engineer, decompile, disassemble or otherwise attempt to derive the source code, algorithms or
-       internal structure of the Software, except to the extent that applicable law expressly permits it despite
-       this restriction;
-   (c) modify, adapt, translate or create derivative works of the compiled parts of the Software;
-   (d) remove, alter or obscure any copyright, license or attribution notice of the Software;
-   (e) use the Software to build a competing simulator or to provide it as a hosted service to third parties.
+   (b) reverse engineer, decompile, disassemble, decrypt or otherwise attempt to derive the source code, algorithms,
+       numerical methods or internal structure of the Software, including by unpacking or analyzing its compiled
+       modules, inspecting or tracing it while it runs, or systematically probing its behavior or results in order
+       to reproduce its methods, except to the extent that applicable law expressly permits it despite this
+       restriction;
+   (c) extract, copy or reuse the models, model weights, parameter tables and other data bundled with the Software
+       outside the Software, or use the Software, its code or its outputs to train or build another model or
+       software that replicates its functions;
+   (d) circumvent, disable or tamper with any license check, technical protection or usage limit of the Software;
+   (e) modify, adapt, translate or create derivative works of the compiled parts of the Software;
+   (f) remove, alter or obscure any copyright, license or attribution notice of the Software;
+   (g) use the Software to build a competing simulator or to provide it as a hosted service to third parties.
 
 5. Citation
    If you publish work (articles, theses, reports, presentations) that uses results obtained with the Software,
@@ -63,7 +69,19 @@ By installing or using the Software you agree to this Agreement. If you do not a
    OR DAMAGE TO PROPERTY OR EQUIPMENT) ARISING OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE, EVEN IF
    ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
 
-10. Termination and contact
+10. Usage record
+   (a) Each time the window of the Software starts, after you accepted this Agreement, the Software sends a record of
+       the start to a server of the Licensor. The record holds the internet (IP) address, the name of the network
+       (usually your institution or internet provider), the country, a code of your computer, the version and edition
+       of the Software, and the time. The code is a hash from which the identifier of the computer cannot be read back.
+   (b) Your name, the name of your computer, your models, data and results are not sent.
+   (c) The Licensor uses the records only to know which institutions use the Software, how much it is used, and
+       whether its use agrees with this Agreement. They are not published or sold, and are deleted after one year. They
+       are stored by Cloudflare, Inc. on behalf of the Licensor, possibly outside your country.
+   (d) You may ask the Licensor (section 11) which records belong to your computer or institution, and to delete them.
+   (e) The Software works the same when the server cannot be reached.
+
+11. Termination and contact
    This license terminates automatically if you breach this Agreement; you must then stop using and delete all
    copies of the Software. The Licensor may change the terms for future versions of the Software.
    Commercial licenses and questions: Damdae Park, https://github.com/damdaepark
