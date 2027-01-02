@@ -16,7 +16,7 @@ See the [tutorial video](https://github.com/damdaepark/sargent/releases/download
 (8 min 52 s, MP4) for the core features in one design session run from the AI chat, from the screening of molecules
 to the link to a physical plant.
 
-> **Version 0.6** is the current public build. It contains the simulator, the optimizers, the simulator links and the
+> **Version 0.6.1** is the current public build. It contains the simulator, the optimizers, the simulator links and the
 > AI assistant. Heat exchanger network synthesis, TEA / LCA and the AI prediction models are not included in this
 > build; their buttons are shown but disabled. They will be enabled from version 1.0 on (see [Roadmap](#roadmap)).
 
@@ -197,7 +197,14 @@ public build yet.
 - Property analysis: pure-component curves, Txy / Pxy, ternary residue-curve maps, azeotrope search, phase
   envelopes
 
-What is new in 0.6:
+What is new in 0.6.1 (fixes only):
+
+- Windows: the window opens in a conda environment that holds the package `icu`. Before, PySide6 stopped there with
+  "DLL load failed while importing QtCore".
+- Help > Evaluation: the equations of the equipment costs, of the TEA and of the LCA, with worked examples. (TEA / LCA
+  itself is not included in this build.)
+
+New in 0.6:
 
 - Property parameters (binary interaction, Henry's constants, critical constants, correlation coefficients) as
   variables of case studies and derivative-free optimizations.
